@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Student Management</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Student Management</h1>
+
+        <form id="student-form">
+            <input type="hidden" id="student-id">
+            <label>Name: <input id="name" required></label><br>
+            <label>Email: <input id="email" required></label><br>
+            <label>Course: <input id="course"></label><br>
+            <button type="submit">Save</button>
+            <button type="button" id="cancel-btn">Cancel</button>
+        </form>
+
+        <button id="refresh">Refresh</button>
+
+        <table id="students-table" border="1" style="width:100%; margin-top:12px">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <!-- Load app.js from /js/app.js -->
+    <script src="/js/app.js"></script>
+</body>
+
+</html>

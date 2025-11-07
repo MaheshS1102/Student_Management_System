@@ -1,0 +1,117 @@
+:root {
+    --bg: #0f0f10;
+    --card: #111213;
+    --accent: #7cc6ff;
+    --muted: #9aa0a6
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Inter, Segoe UI, Roboto, Arial, sans-serif
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(180deg, #080808, #0b1020);
+    color: #f6f7f8
+}
+
+.container {
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 16px
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 28px
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6)
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 12px
+}
+
+.row label {
+    width: 80px;
+    color: var(--muted)
+}
+
+.row input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    background: #0b0b0c;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #fff
+}
+
+.actions {
+    display: flex;
+    gap: 8px
+}
+
+button {
+    background: var(--accent);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #052028
+}
+
+button.ghost {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: var(--muted)
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    font-size: 14px
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px
+}
+
+#empty {
+    padding: 10px
+}
+
+.actions .small {
+    padding: 6px 8px;
+    font-size: 13px;
+    border-radius: 6px
+}
+
+.action-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: var(--muted);
+    cursor: pointer
+}
